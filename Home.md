@@ -1,9 +1,11 @@
 Welcome to the SpectorFront wiki!<br>
 <br>
-[AAbstractEnemySpawner](https://github.com/uxtuno/SpectorFront/wiki/AAbstractEnemySpawner):すべてのSpanwerの基底クラス<br>
-AEnemySpawner<br>
-ASpawnDirector<br>
-IEnemyInterface<br>
-IDamageListener<br>
+<table>
+<tr><td></td><td>すべてのSpanwerの基底クラス</td></tr>
+<tr><td>AEnemySpawner</td></tr>
+<tr><td>ASpawnDirector</td></tr>
+<tr><td>IEnemyInterface</td></tr>
+<tr><td>IDamageListener</td></tr>
+</table>
 <br>
 
